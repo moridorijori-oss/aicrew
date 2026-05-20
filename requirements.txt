@@ -1,2 +1,5 @@
 mcp
 openpyxl
+anthropic
+requests
+beautifulsoup4
